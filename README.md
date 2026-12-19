@@ -413,3 +413,7 @@ Data is not bundled. Use the paths in each example's usage string and supply you
   year={2025}
 }
 ```
+
+## About Clone
+
+HEVEC is open-sourced by [Clone](https://clone.is), an AI research company building personal user models and [Clone Code](https://clone.is/code).
